@@ -24,6 +24,7 @@
 // Stake size shrinks as equity falls, keeping maximum drawdown well inside
 // the 50% guardrail, and minimum-size probes pad the round-tripped coin
 // count past the 20-coin minimum bar when the selective signal is quiet.
+// (Re-checked before submission: parameters unchanged from the dev sweep.)
 
 import { LAMPORTS_PER_SOL, runBot, type OrderInput } from './vendor/makefun-bot.ts';
 
